@@ -5,7 +5,7 @@ meta {
 }
 
 post {
-  url: http://localhost:8080/api/investigadores
+  url: http://localhost:8000/api/investigadores
   body: json
   auth: none
 }
@@ -14,17 +14,14 @@ headers {
   Content-Type: application/json
 }
 
+script:pre-request {
+  bru.setVar("investigadorEmail", "prueba.copilot." + Date.now() + "@uptc.edu.co");
+}
+
 body:json {
   {
     "nombreCompleto": "Carlos Mendoza",
-    "correoInstitucional": "carlos.mendoza@universidad.edu.co",
+    "correoInstitucional": "{{investigadorEmail}}",
     "grupoInvestigacion": "Grupo de Inteligencia Artificial"
-  }
-}
-
-script:post-response {
-  if (res.status === 201 || res.status === 200) {
-    let email = res.body.correoInstitucional || "carlos.mendoza@universidad.edu.co";
-    bru.setVar("investigadorEmail", email);
   }
 }
