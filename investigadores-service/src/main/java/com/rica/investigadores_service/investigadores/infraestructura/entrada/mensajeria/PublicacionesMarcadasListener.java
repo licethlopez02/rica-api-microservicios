@@ -1,6 +1,6 @@
 package com.rica.investigadores_service.investigadores.infraestructura.entrada.mensajeria;
 
-import com.rica.investigadores_service.investigadores.aplicacion.InvestigadorUseCase;
+import com.rica.investigadores_service.investigadores.puertos.entrada.InvestigadorUseCase;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.slf4j.MDC;

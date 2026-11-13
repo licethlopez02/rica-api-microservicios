@@ -4,7 +4,7 @@ package com.rica.investigadores_service.investigadores.infraestructura.salida.pe
 import org.springframework.stereotype.Component;
 
 import com.rica.investigadores_service.investigadores.dominio.Investigador;
-import com.rica.investigadores_service.investigadores.aplicacion.RepositorioInvestigadores;
+import com.rica.investigadores_service.investigadores.puertos.salida.RepositorioInvestigadores;
 
 import java.util.List;
 import java.util.Optional;

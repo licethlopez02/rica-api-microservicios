@@ -5,6 +5,7 @@ import org.springframework.stereotype.Component;
 import com.rica.investigadores_service.investigadores.dominio.CorreoDuplicadoException;
 import com.rica.investigadores_service.investigadores.dominio.CorreoInstitucional;
 import com.rica.investigadores_service.investigadores.dominio.Investigador;
+import com.rica.investigadores_service.investigadores.puertos.salida.RepositorioInvestigadores;
 
 @Component
 public class InvestigadorFactory {

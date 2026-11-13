@@ -3,7 +3,7 @@ package com.rica.investigadores_service.investigadores.infraestructura.entrada.g
 import com.rica.investigadores_service.grpc.InvestigadorGrpcGrpc;
 import com.rica.investigadores_service.grpc.InvestigadorRequest;
 import com.rica.investigadores_service.grpc.InvestigadorResponse;
-import com.rica.investigadores_service.investigadores.aplicacion.RepositorioInvestigadores;
+import com.rica.investigadores_service.investigadores.puertos.salida.RepositorioInvestigadores;
 import io.grpc.stub.StreamObserver;
 import org.springframework.stereotype.Service;
 

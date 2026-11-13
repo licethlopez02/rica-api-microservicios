@@ -6,7 +6,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import com.rica.investigadores_service.investigadores.dominio.Investigador;
-import com.rica.investigadores_service.investigadores.aplicacion.InvestigadorUseCase;
+import com.rica.investigadores_service.investigadores.puertos.entrada.InvestigadorUseCase;
 
 import java.net.URI;
 import java.util.List;
